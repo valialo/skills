@@ -1,6 +1,6 @@
 # Valialo para Claude
 
-Valialo hace las tareas de cada inmueble desde la IA que ya usas. Con este plugin, Claude sabe cuándo y cómo usar el conector de Valialo para averiguar el precio de mercado de un inmueble, buscar inmuebles en venta y alquiler para ti o para tu cliente, armar una página de opciones con la marca de tu inmobiliaria, preguntarle al colega que publicó un inmueble y revisar tus tareas y tu saldo.
+Valialo hace tus tareas inmobiliarias desde la IA que ya usas. Con este plugin, Claude sabe cuándo y cómo usar el conector de Valialo para averiguar el precio de mercado de un inmueble, buscar inmuebles en venta y alquiler para ti o para tu cliente, armar una página de opciones con la marca de tu inmobiliaria, preguntarle al colega que publicó un inmueble y revisar tus tareas y tu saldo.
 
 Valialo trabaja con inmuebles de Argentina, Chile, Colombia, Ecuador, México, Panamá y Perú, y responde en español.
 
