@@ -1,6 +1,6 @@
 # Valialo para Claude
 
-Valialo hace tus tareas inmobiliarias desde la IA que ya usas. Con este plugin, Claude sabe cuándo y cómo usar el conector de Valialo para averiguar el precio de mercado de un inmueble, buscar inmuebles en venta y alquiler para ti o para tu cliente, armar una página de opciones con la marca de tu inmobiliaria, preguntarle al colega que publicó un inmueble y revisar tus tareas y tu saldo.
+Valialo hace tus tareas inmobiliarias desde la IA que ya usas. Con este plugin, Claude sabe cuándo y cómo usar el conector de Valialo para averiguar el precio de mercado de un inmueble, buscar inmuebles en venta y alquiler para ti o para tu cliente, armar una página de opciones con la marca de tu inmobiliaria, preguntarle al colega que publicó un inmueble, revisar y preparar contratos, llevar a tus clientes, armar el contenido de un inmueble para tus redes, armar tu presentación para captar, llevar tus anuncios en Facebook e Instagram y revisar tus tareas y tu saldo.
 
 Valialo trabaja con inmuebles de Argentina, Chile, Colombia, Ecuador, México, Panamá y Perú, y responde en español.
 
@@ -13,6 +13,12 @@ Valialo trabaja con inmuebles de Argentina, Chile, Colombia, Ecuador, México, P
 | enviar-opciones | Una página con hasta 12 inmuebles para tu cliente, con tu marca |
 | preguntar-al-colega | Preguntar por WhatsApp al colega si un inmueble sigue disponible, pedir una visita o un dato |
 | mis-tareas | Tus tareas, sus entregas, sus recibos y tu saldo |
+| contratos-inmobiliarios | Revisar el contrato que te pasaron, preparar uno nuevo o pedir la plantilla del país en Word |
+| documentos-inmobiliarios | La presentación para captar, la comparación de opciones y el informe al propietario, con tu marca |
+| programar-tu-contenido | Programar en tus redes el contenido que arma Valialo, con los conectores de tu propia IA y tu sí |
+| tus-anuncios | Armar, encender con tu sí y revisar tus anuncios de Facebook e Instagram, con el reporte para el propietario |
+
+Tus clientes (tu CRM: a quién escribirle hoy, en qué va cada uno y tus recordatorios) se usa directo con las herramientas del conector.
 
 Además declara el conector remoto de Valialo en `https://valialo.com/mcp`, el mismo que está publicado en el directorio de Claude.
 
@@ -21,6 +27,8 @@ Además declara el conector remoto de Valialo en `https://valialo.com/mcp`, el m
 - El plugin solo contiene instrucciones en texto (las skills) y la dirección del conector. No trae scripts, hooks, comandos ni programas.
 - Las herramientas corren en el servidor de Valialo, en `https://valialo.com/mcp`. Claude le envía lo que el usuario pide para cada tarea: por ejemplo, la dirección y las áreas de un inmueble, o la zona y el presupuesto de una búsqueda.
 - La tarea de preguntar al colega le escribe por WhatsApp a una persona real, la que publicó el inmueble, y solo después de que el usuario lo confirma.
+- Tus anuncios enciende una campaña o sube su presupuesto solo después de que el usuario ve la vista previa y lo confirma. Valialo no guarda claves ni tokens de Meta ni de tus redes: programar y anunciar usan los conectores de tu propia IA.
+- Tus clientes guarda en tu cuenta de Valialo los datos de tus clientes que tú le mandas, y solo tú los ves.
 - Para usar las tareas, el usuario entra con su número de WhatsApp en la pantalla de Valialo. El plugin no guarda claves ni tokens.
 - Valialo trata los datos según su política de privacidad: https://valialo.com/privacidad
 
@@ -38,4 +46,4 @@ Valialo es un producto de Valia USA Corp. Más información y contacto: https://
 
 ## In English
 
-Valialo is an AI agent for real estate agencies and agents in Latin America. This plugin teaches Claude to use the Valialo connector (`https://valialo.com/mcp`) to get the market price of a property, search listings for sale and rent, send a branded page of options to a client, ask the listing agent a question over WhatsApp and review past tasks. It covers Argentina, Chile, Colombia, Ecuador, Mexico, Panama and Peru and works in Spanish. The plugin contains only text skills and the connector address, with no scripts or hooks.
+Valialo is an AI agent for real estate agencies and agents in Latin America. This plugin teaches Claude to use the Valialo connector (`https://valialo.com/mcp`) to get the market price of a property, search listings for sale and rent, send a branded page of options to a client, ask the listing agent a question over WhatsApp, review and draft contracts, keep track of clients, create social media content for a property, build listing presentations, run Facebook and Instagram ads and review past tasks. It covers Argentina, Chile, Colombia, Ecuador, Mexico, Panama and Peru and works in Spanish. The plugin contains only text skills and the connector address, with no scripts or hooks.

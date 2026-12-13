@@ -1,8 +1,8 @@
 {
   "name": "valialo",
   "displayName": "Valialo",
-  "version": "1.0.5",
-  "description": "Tus tareas inmobiliarias desde Claude: precio de mercado, búsqueda para tu cliente, opciones con tu marca y consultas al colega, en Argentina, Chile, Colombia, Ecuador, México, Panamá y Perú.",
+  "version": "1.1.0",
+  "description": "Tus tareas inmobiliarias desde Claude: precio de mercado, búsqueda para tu cliente, opciones con tu marca, consultas al colega, contratos, tus clientes, contenido para tus redes, presentaciones para captar y tus anuncios en Facebook e Instagram, en Argentina, Chile, Colombia, Ecuador, México, Panamá y Perú.",
   "author": {
     "name": "Valia USA Corp",
     "url": "https://valialo.com"
@@ -24,6 +24,10 @@
     "alquiler",
     "venta",
     "real estate",
-    "Latinoamérica"
+    "Latinoamérica",
+    "contratos",
+    "CRM inmobiliario",
+    "contenido para redes",
+    "anuncios en Facebook e Instagram"
   ]
 }
