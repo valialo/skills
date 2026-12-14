@@ -27,7 +27,7 @@ Además declara el conector remoto de Valialo en `https://valialo.com/mcp`, el m
 - Las herramientas corren en el servidor de Valialo, en `https://valialo.com/mcp`. Claude le envía lo que el usuario pide para cada tarea: por ejemplo, la dirección y las áreas de un inmueble, o la zona y el presupuesto de una búsqueda.
 - La tarea de preguntar al colega le escribe por WhatsApp a una persona real, la que publicó el inmueble, y solo después de que el usuario lo confirma.
 - Tus anuncios enciende una campaña o sube su presupuesto solo después de que el usuario ve la vista previa y lo confirma. Valialo no guarda claves ni tokens de Meta ni de tus redes: programar y anunciar usan los conectores de tu propia IA.
-- Tus clientes guarda en tu cuenta de Valialo los datos de tus clientes que tú le mandas, y solo tú los ves.
+- Tus clientes guarda en tu cuenta de Valialo los datos de tus clientes que tú le mandas, y solo tú los ves. En una cuenta de equipo, el dueño ve a todas las personas y cada miembro ve las suyas.
 - Para usar las tareas, el usuario entra con su número de WhatsApp en la pantalla de Valialo. El plugin no guarda claves ni tokens.
 - Valialo trata los datos según su política de privacidad: https://valialo.com/privacidad
 
