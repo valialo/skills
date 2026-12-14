@@ -17,8 +17,7 @@ Valialo trabaja con inmuebles de Argentina, Chile, Colombia, Ecuador, México, P
 | documentos-inmobiliarios | La presentación para captar, la comparación de opciones y el informe al propietario, con tu marca |
 | programar-tu-contenido | Programar en tus redes el contenido que arma Valialo, con los conectores de tu propia IA y tu sí |
 | tus-anuncios | Armar, encender con tu sí y revisar tus anuncios de Facebook e Instagram, con el reporte para el propietario |
-
-Tus clientes (tu CRM: a quién escribirle hoy, en qué va cada uno y tus recordatorios) se usa directo con las herramientas del conector.
+| tus-clientes | Tu CRM: a quién escribirle hoy, en qué va cada cliente, tus recordatorios y lo nuevo para lo que busca cada uno |
 
 Además declara el conector remoto de Valialo en `https://valialo.com/mcp`, el mismo que está publicado en el directorio de Claude.
 
