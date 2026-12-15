@@ -26,7 +26,7 @@ La IA del usuario trabaja en Meta con el conector oficial de Meta Ads. Valialo g
 2. **Registra lo creado** con `valialo_anuncios_registrar` (`evento: "creada"`): el modo que devolvió Meta (pausa o borrador), los ids de la campaña y del conjunto, y qué anuncio de Meta es cada código.
 3. **Muestra la vista previa** de cada anuncio con `ads_get_ad_preview` y pregunta si la enciende. Si Meta la dejó como borrador, dile que publicar enciende y gasta en ese momento.
 4. **Encender, solo con su sí escrito en este chat.** Regístralo con `evento: "si"` y enciende los tres niveles (campaña, conjunto y anuncio) con `ads_activate_entity`. Después registra lo hecho con `evento: "hecho"`.
-5. Si Meta da un error, léelo con `ads_get_errors` y dile al usuario qué hacer.
+5. Si Meta da un error, léelo con `ads_get_errors` y dile al usuario qué hacer. Un borrador no se lee con `ads_get_errors`: sus errores vienen en `active_errors` de `ads_get_ad_entities` con `object_state: "draft"`. Los que ya conocemos: el WhatsApp sin vincular a la página (subcodes 1487246 y 2446886) y `advantage_audience` sin declarar (subcode 1870227).
 
 ## Revisar y cuidar
 
@@ -41,7 +41,7 @@ La IA del usuario trabaja en Meta con el conector oficial de Meta Ads. Valialo g
 
 - `valialo_anuncios_reporte` con `tipo: "semana"` (lo gastado, quiénes escribieron y los clientes de verdad por anuncio) o `tipo: "cierre"` (toda la campaña).
 - Si el reporte pregunta cuántos de los que escribieron eran clientes de verdad, regístralo con `evento: "clientes"`.
-- **Para el propietario:** `tipo: "propietario"` con el `inmueble`, el nombre del propietario en `para` y la `nota` del agente inmobiliario si la da. Sale una página de usted con la marca del agente inmobiliario, sin nombres ni teléfonos de los interesados. Lo gastado sale solo con `mostrar_gasto: true`, si él lo pide. Muestra el enlace tal cual.
+- **Para el propietario:** `tipo: "propietario"` con el `inmueble`, el nombre del propietario en `para` y la `nota` del agente inmobiliario si la da. Sale una página de usted con la marca del agente inmobiliario, sin nombres ni teléfonos de los interesados. Lo gastado sale solo con `mostrar_gasto: true`, si él lo pide. Entrega el enlace y el PDF tal cual: es un informe de usted con su marca, listo para reenviar.
 
 ## Reglas
 
