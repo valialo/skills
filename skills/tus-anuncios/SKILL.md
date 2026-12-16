@@ -22,7 +22,7 @@ La IA del usuario trabaja en Meta con el conector oficial de Meta Ads. Valialo g
 
 ## Crear y encender
 
-1. **Crear, todo apagado,** solo después del sí al plan, en este orden: `ads_create_campaign`; `ads_create_creative` por cada anuncio, antes del conjunto; `ads_create_ad` con el conjunto y el anuncio en una sola llamada. Una pieza con `ia_generativa` se declara hecha con IA al crear el creativo, y las mejoras automáticas que cambian las fotos se apagan.
+1. **Crear, todo apagado,** solo después del sí al plan, en este orden: `ads_create_campaign`; `ads_create_creative` por cada anuncio, antes del conjunto; `ads_create_ad` con el conjunto y el anuncio en una sola llamada. Si el usuario trae una pieza propia hecha con IA, se declara así al crear el creativo. Las mejoras automáticas que cambian las fotos se apagan.
 2. **Registra lo creado** con `valialo_anuncios_registrar` (`evento: "creada"`): el modo que devolvió Meta (pausa o borrador), los ids de la campaña y del conjunto, y qué anuncio de Meta es cada código.
 3. **Muestra la vista previa** de cada anuncio con `ads_get_ad_preview` y pregunta si la enciende. Si Meta la dejó como borrador, dile que publicar enciende y gasta en ese momento.
 4. **Encender, solo con su sí escrito en este chat.** Regístralo con `evento: "si"` y enciende los tres niveles (campaña, conjunto y anuncio) con `ads_activate_entity`. Después registra lo hecho con `evento: "hecho"`.

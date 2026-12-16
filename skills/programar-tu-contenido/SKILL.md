@@ -5,7 +5,7 @@ description: Pide a Valialo el contenido para redes de un inmueble del agente in
 
 # Contenido para tus redes y programarlo
 
-Valialo arma el contenido de un inmueble del agente inmobiliario y lo entrega en un visor, con cada pieza y su texto para copiar y descargar. Las piezas llevan su marca y ninguna marca de Valialo. Valialo no publica ni programa: lo hace la IA del usuario, con el conector de redes que él tenga, y solo con su sí.
+Valialo arma el contenido de un inmueble del agente inmobiliario y lo entrega en un visor, con cada pieza y su texto para copiar y descargar. Las imágenes y los videos se arman con las fotos reales del inmueble, sus datos y plantillas de diseño: ningún modelo de IA crea imágenes, video ni voz. Las piezas llevan su marca y ninguna marca de Valialo. Valialo no publica ni programa: lo hace la IA del usuario, con el conector de redes que él tenga, y solo con su sí.
 
 ## Pedir el contenido
 
@@ -24,7 +24,7 @@ Para el texto del aviso en portales (títulos, descripciones y viñetas), usa `v
 
 - El visor es un enlace que termina en `/e/` y un código de 10 caracteres. Su versión en JSON es el mismo enlace con `.json` al final.
 - En el JSON están:
-  - `piezas`: cada una con `tipo` (reel, post, lamina o historia), `estilo`, `orden`, `texto`, `ia_generativa` y sus `archivos` (`url`, `formato`, `ancho`, `alto`). Las láminas son un carrusel, en su orden.
+  - `piezas`: cada una con `tipo` (reel, post, lamina o historia), `estilo`, `orden`, `texto` y sus `archivos` (`url`, `formato`, `ancho`, `alto`). Las láminas son un carrusel, en su orden.
   - `textos`: el de Instagram, Facebook y TikTok, el de WhatsApp para grupos y listas, y una línea para el estado.
   - `calendario`, en la semana: la fecha, la hora, la pieza y la red de cada día.
   - `vence`: después de esa fecha los archivos ya no se pueden bajar.
@@ -42,7 +42,6 @@ Para el texto del aviso en portales (títulos, descripciones y viñetas), usa `v
 - No programes ni publiques nada sin un sí escrito del usuario a esa tabla. Un cambio de fecha, hora, red o texto es una tabla nueva y otro sí.
 - Deja cada pieza programada en su fecha y hora. No publiques al instante.
 - Usa los archivos del JSON tal como están, sin cambiar las imágenes ni los videos.
-- Una pieza con `ia_generativa: true` se marca como hecha con IA en la red que lo pida.
 - Al terminar, muestra la tabla con lo que quedó programado y lo que no, con el motivo.
 
 ## Reglas

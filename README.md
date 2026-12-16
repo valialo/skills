@@ -17,7 +17,7 @@ Valialo trabaja con inmuebles de Argentina, Chile, Colombia, Ecuador, México, P
 | mis-tareas | Tus tareas, sus entregas, sus recibos y tu saldo |
 | contratos-inmobiliarios | Revisar el contrato que te pasaron, preparar uno nuevo o pedir la plantilla del país en Word |
 | documentos-inmobiliarios | La presentación para captar, la comparación de opciones y el informe al propietario, con tu marca |
-| programar-tu-contenido | Programar en tus redes el contenido que arma Valialo, con los conectores de tu propia IA y tu sí |
+| programar-tu-contenido | Programar en tus redes el contenido que Valialo arma con las fotos reales de tu inmueble, con los conectores de tu propia IA y tu sí |
 | tus-anuncios | Armar, encender con tu sí y revisar tus anuncios de Facebook e Instagram, con el reporte para el propietario |
 | tus-clientes | Tu CRM: a quién escribirle hoy, en qué va cada cliente, tus recordatorios y lo nuevo para lo que busca cada uno |
 
