@@ -1,6 +1,6 @@
 ---
 name: documentos-inmobiliarios
-description: Arma con Valialo los documentos de un agente inmobiliario con su marca, listos para reenviar: la presentación para captar un inmueble con su precio de mercado, la comparación de 2 a 5 opciones para un cliente, el informe mensual para el propietario, el folleto de un inmueble publicado y la presentación de su inmobiliaria. Úsala cuando el usuario pide una presentación para la cita con un propietario, comparar opciones para su cliente, un informe o reporte mensual para el propietario de un inmueble publicado, un folleto o «mi presentación».
+description: "Arma con Valialo los documentos de un agente inmobiliario con su marca, listos para reenviar: la presentación para captar un inmueble con su precio de mercado, la comparación de 2 a 5 opciones para un cliente, el informe mensual para el propietario, el folleto de un inmueble publicado y la presentación de su inmobiliaria. Úsala cuando el usuario pide una presentación para la cita con un propietario, comparar opciones para su cliente, un informe o reporte mensual para el propietario de un inmueble publicado, un folleto o «mi presentación»."
 ---
 
 # Documentos inmobiliarios con Valialo

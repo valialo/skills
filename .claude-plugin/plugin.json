@@ -1,8 +1,8 @@
 {
   "name": "valialo",
   "displayName": "Valialo",
-  "version": "1.1.1",
-  "description": "Tus tareas inmobiliarias desde Claude: precio de mercado, búsqueda para tu cliente, opciones con tu marca, consultas al colega, contratos, tus clientes, contenido para tus redes, presentaciones para captar y tus anuncios en Facebook e Instagram, en Argentina, Chile, Colombia, Ecuador, México, Panamá y Perú.",
+  "version": "1.2.0",
+  "description": "Tus tareas inmobiliarias desde Claude: precio de mercado, búsqueda para tu cliente, opciones con tu marca, publicar tus inmuebles, guardar pedidos, responder a tus colegas, contratos, tus clientes, contenido para tus redes, presentaciones para captar y tus anuncios en Facebook e Instagram, en Argentina, Chile, Colombia, Ecuador, México, Panamá y Perú.",
   "author": {
     "name": "Valia USA Corp",
     "url": "https://valialo.com"

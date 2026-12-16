@@ -1,6 +1,6 @@
 ---
 name: tus-clientes
-description: Lleva con Valialo el CRM del agente inmobiliario: a quién escribirle hoy y por qué, en qué etapa va cada cliente o propietario, quién no responde, recordatorios y lo nuevo de la red para lo que busca cada cliente. Úsala cuando el usuario pregunta a quién le escribe, cómo están sus clientes o qué sabe de una persona, quiere anotar o actualizar a un cliente o un propietario, importar una lista, pide que le recuerdes algo o quiere ver su embudo.
+description: "Lleva con Valialo el CRM del agente inmobiliario: a quién escribirle hoy y por qué, en qué etapa va cada cliente o propietario, quién no responde, recordatorios y lo nuevo de la red para lo que busca cada cliente. Úsala cuando el usuario pregunta a quién le escribe, cómo están sus clientes o qué sabe de una persona, quiere anotar o actualizar a un cliente o un propietario, importar una lista, pide que le recuerdes algo o quiere ver su embudo."
 ---
 
 # Tus clientes con Valialo
