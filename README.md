@@ -10,6 +10,7 @@ Valialo trabaja con inmuebles de Argentina, Chile, Colombia, Ecuador, México, P
 |---|---|
 | precio-de-mercado | El precio de mercado de un inmueble, con rango, comparables e informe |
 | buscar-inmuebles | Buscar casas, departamentos, oficinas, locales y terrenos, ver más y afinar |
+| preparar-y-subir-inmueble | Preparar un inmueble tuyo desde su aviso o tus notas y publicarlo gratis en Valialo, con tu sí |
 | enviar-opciones | Una página con hasta 12 inmuebles para tu cliente, con tu marca |
 | preguntar-al-colega | Preguntar por WhatsApp al colega si un inmueble sigue disponible, pedir una visita o un dato |
 | mis-tareas | Tus tareas, sus entregas, sus recibos y tu saldo |
@@ -26,6 +27,7 @@ Además declara el conector remoto de Valialo en `https://valialo.com/mcp`, el m
 - El plugin solo contiene instrucciones en texto (las skills) y la dirección del conector. No trae scripts, hooks, comandos ni programas.
 - Las herramientas corren en el servidor de Valialo, en `https://valialo.com/mcp`. Claude le envía lo que el usuario pide para cada tarea: por ejemplo, la dirección y las áreas de un inmueble, o la zona y el presupuesto de una búsqueda.
 - La tarea de preguntar al colega le escribe por WhatsApp a una persona real, la que publicó el inmueble, y solo después de que el usuario lo confirma.
+- Publicar un inmueble guarda un borrador y lo publica solo después de que el usuario ve el resumen y lo confirma. La dirección exacta queda en privado, salvo que el usuario pida mostrarla.
 - Tus anuncios enciende una campaña o sube su presupuesto solo después de que el usuario ve la vista previa y lo confirma. Valialo no guarda claves ni tokens de Meta ni de tus redes: programar y anunciar usan los conectores de tu propia IA.
 - Tus clientes guarda en tu cuenta de Valialo los datos de tus clientes que tú le mandas, y solo tú los ves. En una cuenta de equipo, el dueño ve a todas las personas y cada miembro ve las suyas.
 - Para usar las tareas, el usuario entra con su número de WhatsApp en la pantalla de Valialo. El plugin no guarda claves ni tokens.
