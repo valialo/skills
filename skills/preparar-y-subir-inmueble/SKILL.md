@@ -19,7 +19,7 @@ No inventes datos. Lo que el aviso o el usuario no dicen, se pregunta. Esto vale
    - `tipo`: departamento, casa, oficina, local (comercial), local_industrial (galpón, nave, bodega o almacén) o terreno.
    - `precio` y `moneda`. En alquiler, el precio de un mes. Si el aviso dice «$» y en su país se usan dos monedas, pregunta cuál es.
    - `zona`: distrito, colonia, barrio, comuna, sector o corregimiento. Si hay varias con ese nombre, con su ciudad.
-   - `enlace_maps` o `direccion` con su número. La dirección queda en privado.
+   - `direccion`: su dirección con número, o `enlace_maps`: el enlace de Google Maps del inmueble, en ese orden. Pide primero la dirección, que queda en privado.
    - `area_construida`, `area_terreno` y `area_total`, en m².
    - `dormitorios` y `banos`, obligatorios en departamentos y casas.
    - `estacionamientos`, `piso`, `anio` y `mantenimiento`, si los tiene.
